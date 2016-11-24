@@ -1,4 +1,6 @@
-When configuring and creating/testing, you can use a tool such as DbgView (http://technet.microsoft.com/en-us/sysinternals/bb896647) to catch logging information from MRE. You can also redirect logging information to a file. Create and specify the following registry key to set the file name for debugging information.
+When configuring and creating/testing, you can use a tool such as DbgView (http://technet.microsoft.com/en-us/sysinternals/bb896647) to catch logging information from MRE.
+
+You can also redirect logging information to a file. Create and specify the following registry key to set the file name for debugging information.
 
 Registry Hive: HKEY_LOCAL_MACHINE\SOFTWARE\Granfeldt\FIM\MRE
 
