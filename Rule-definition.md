@@ -24,8 +24,9 @@ Each rule is contained between the tags <Rule> and </Rule> and within this tag t
 * _[Action|Action element]_ element: This is the action that MRE should perform against the objects in the connector space if the conditions are met. See details for supported actions
 * _[Helpers](Helpers)_: Allows you to add rule instance helpers
 * _ConditionalRename_ element: Allows you to specify rename action and conditions (more below)
-* _Conditions_ element: Allows you to specify conditions for for rule action to take place
+* [Conditions](conditions): Allows you to specify conditions for for rule action to take place
 * _InitialFlows_ element: Allows you to specify flow-once values for provisioning actions.
 
 Read more about
-* [Rules](Rules)
+* [What are rules](Rules)
+* 
