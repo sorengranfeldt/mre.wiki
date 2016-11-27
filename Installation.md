@@ -17,8 +17,8 @@ Then, to start using the this kit, all you have to do is copy the FIM.MRE.dll to
 * Copy FIM.MRE.dll to this directory
 * Edit the *.FIM.MRE.xml files to create [the rules] that fit your installation and places the files in the Extensions folder as well (you can specify an [alternative path|alternative rule path] for the rule files)
 * Enable provisioning under Tools -> Options in the menu of the FIM Synchronization Service Manager (see screenshot below)
-** Select "Enable metaverse rules extension" and click 'Browse' and select 'FIM.MRE.dll' as the rules extension
-** Select "Enable Provisioning Rules Extension" to put FIM.MRE.dll into action
+* Select "Enable metaverse rules extension" and click 'Browse' and select 'FIM.MRE.dll' as the rules extension
+* Select "Enable Provisioning Rules Extension" to put FIM.MRE.dll into action
 * Off you go - do some synchronization and see your rules come into play
 
 > _NOTE_ - if you edit the rules files *.FIM.MRE.xml, you should restart the FIM Synchronization Service to make sure the framework picks up the latest rule files. 
