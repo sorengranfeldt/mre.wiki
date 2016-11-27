@@ -1,4 +1,3 @@
-# Helpers element
 The Helpers element allows you to define helper values that can be used in your initial flows. For example, you may want to generate a single GUID that is used in multiple attribute flows.
 
 The top level Helpers element contains one or more helper types from the list below
