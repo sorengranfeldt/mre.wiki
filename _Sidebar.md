@@ -1,3 +1,3 @@
 # [Home](home)
 # [Rules](rules)
-## [Rule definition](rules definition)
+## [Rule definition](rule definition)
