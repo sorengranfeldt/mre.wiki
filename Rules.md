@@ -1,6 +1,6 @@
-MRE operates from rules and you can have as many rules as you like in this framework for as many object types as you like. All rules should be written in valid XML and are contained in a FIM.MRE.xml file. The rules file can contain as many rules as needed for the configuration.
+MRE operates from rules and you can have as many rules as you like in this framework for as many object types as you like. All rules should be written in valid XML and are contained in a FIM.MRE.xml file. You can have as many rule files as you want and each rule file may contain as many rules as needed for the configuration.
 
-The structure of a FIM.MRE.xml rules file should look like this -
+The structure of a FIM.MRE.xml rule file should look like this -
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -14,7 +14,7 @@ The structure of a FIM.MRE.xml rules file should look like this -
 </RulesFile>
 ```
 
-If you change the rules, the FIM Synchronization Service should be restarted for the new rules files to be picked up.
+If you change the rules, the FIM Synchronization Service should be restarted for the new rule files to be picked up.
 
 Read more about
 * [Rule definition](rule definition)
