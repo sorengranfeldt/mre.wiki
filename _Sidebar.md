@@ -1,5 +1,6 @@
 ## [Home](home)
-## [Rules](rules)
+## Rules
+* [What are rules?](rules)
 * [Rule definition](rule definition)
 
 ## Installation
