@@ -1,18 +1,6 @@
-A rule defines actions that may be taken when a metaverse object is 'touched' or changed. You can have as many rules as you like in this framework for as many object types as you like. 
+MRE operates from rules and you can have as many rules as you like in this framework for as many object types as you like. All rules should be written in valid XML and are contained in a FIM.MRE.xml file. The rules file can contain as many rules as needed for the configuration.
 
-All rules should be written in valid XML and are contained in a FIM.MRE.xml file. The rules file can contain as many rules as needed for the configuration.
-
-A rule consists of the following –
-* A name and description
-* Whether or not it is enabled
-* A source (metaverse object) and target object (connector space object)
-* The name of the Management Agent being targeted
-* Action (provision, deprovisioning or rename)
-* Helpers
-* Conditions and subconditions for action
-* Initial flows – if any
-
-The structure of a FIM.MRE.xml rules file should be like this -
+The structure of a FIM.MRE.xml rules file should look like this -
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -28,7 +16,19 @@ The structure of a FIM.MRE.xml rules file should be like this -
 
 If you change the rules, the FIM Synchronization Service should be restarted for the new rules files to be picked up.
 
-## Rule definition
+## A rule
+Each rule define an action that may be taken when a metaverse object is 'touched' or changed. You can have as many rules as you like in this framework for as many object types as you like. 
+
+A rule consists of the following –
+* A name and description
+* Whether or not it is enabled
+* A source (metaverse object) and target object (connector space object)
+* The name of the Management Agent being targeted
+* Action (provision, deprovisioning or rename)
+* Helpers
+* Conditions and subconditions for action
+* Initial flows – if any
+
 Each rule is contained between the tags <Rule> and </Rule> and within this tag the following elements are required / allowed -
 * _Name_ element: Contains a descriptive name for the rule. Required. 
 * _Description_ element: Contains a more elaborate description of what the rule does. Not required.
