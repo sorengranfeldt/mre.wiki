@@ -16,7 +16,7 @@ This flow allows for generating a new GUID and flowing this to an attribute. In 
 </AttributeFlowBase>
 ```
 
-!! AttributeFlow xsi:type=AttributeFlowConstant
+### AttributeFlow xsi:type=AttributeFlowConstant
 This type of flow rule allows flowing a constant to an attribute. In the example below the constant ‘A’ in flowed to the connector space object attribute named ‘USERTYPE’.
 
 In the Constant value, you can refer to values from 
@@ -39,7 +39,7 @@ In the Constant value, you can refer to values from
 </AttributeFlowBase>
 ```
 
-Below is an example of using a helper value called 'DNGuid' to set that GUID in both {"[DN]"} and the anchor.
+Below is an example of using a [helper](helpers) value called 'DNGuid' to set that GUID in both [DN] and the anchor.
 
 ```xml
 <AttributeFlowBase xsi:type="AttributeFlowConstant">
