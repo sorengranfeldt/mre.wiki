@@ -1,7 +1,8 @@
 ## [Home](home)
 ## Rules
 * [What are rules?](rules)
-* [Rule definition](rule definition)
+* [Rule definition](rule)
+  * [Action element](action)
 
 ## Installation
 * [Installing MRE](installation)
