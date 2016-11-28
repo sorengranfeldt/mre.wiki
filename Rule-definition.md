@@ -4,14 +4,13 @@ A rule consists of the following and is contained between the tags <Rule> and </
 * [Name](name) - Contains a descriptive name for the rule. Required. 
 * [Description](Description) - Contains a more elaborate description of what the rule does. Not required.
 * [ReferenceId](ReferenceId]) - A unique value for rule lookups used for reprovisioning. Not required (_reserved for future use_).
-* _TargetManagementAgentName_ element: The name of the Management Agent (MA) that is targeted by the rule.
-** The name must match the name of the MA as seen in the FIM Synchronization Service Manager.  
-* _Enabled_ element: This allow for a rule to be enabled or disabled selectivily without disabling provisioning for all rules as you would normally do in FIM. If set to false, the rule is not processed.
+* [TargetManagementAgentName](TargetManagementAgentName) - The name of the Management Agent (MA) that is targeted by the rule.The name must match the name of the MA as seen in the FIM Synchronization Service Manager.  
+* [Enabled](Enabled) - This allow for a rule to be enabled or disabled selectivily without disabling provisioning for all rules as you would normally do in FIM. If set to false, the rule is not processed.
 ** Allowed value(s) are 'true' or 'false' (case-sensitive)  
-* _SourceObject_ element: This is the class of the metaverse object that this rule pertains to, e.g. person or group 
-* _TargetObject_ element: This is the class of the connector space object that this rule pertains to, e.g. user, group, computer. If this is a provisioning rule, this is also the class that would be provisioned to the connector space if conditions are met. 
-* _TargetObjectAdditionalClasses_ element: An optional element that allows you to define additional object classes to add to the new connector space object if supported by the target directory (LDAP servers for example). This can be a static, comma separated list of additional class names, a metaverse attribute containing the classes to add (in the format of #mv:additionalObjectClassesAttributeName#).
-* _[Action|Action element]_ element: This is the action that MRE should perform against the objects in the connector space if the conditions are met. See details for supported actions
+* [SourceObject](SourceObject) - This is the class of the metaverse object that this rule pertains to, e.g. person or group 
+* [TargetObject](TargetObject) - This is the class of the connector space object that this rule pertains to, e.g. user, group, computer. If this is a provisioning rule, this is also the class that would be provisioned to the connector space if conditions are met. 
+* [TargetObjectAdditionalClasses](TargetObjectAdditionalClasses) - An optional element that allows you to define additional object classes to add to the new connector space object if supported by the target directory (LDAP servers for example). This can be a static, comma separated list of additional class names, a metaverse attribute containing the classes to add (in the format of #mv:additionalObjectClassesAttributeName#).
+* [Action](Action) - This is the action that MRE should perform against the objects in the connector space if the conditions are met. See details for supported actions
 * [Helpers](Helpers) - Allows you to add rule instance helpers
 * [ConditionalRename](ConditionalRename) - Allows you to specify rename action and conditions (more below)
 * [Conditions](conditions) - Allows you to specify conditions for for rule action to take place
