@@ -1,6 +1,6 @@
 With each rule, you can have conditions that must match in order for the action specified in the [rule](rule) to be performed against the object in the connector space. All specified conditions must evaluate to true to have the action performed. If just one evaluates to false, no action is taken.
 
-For provisioning rules, the conditions are only validated when no connected object exists in the connector space. This is similar to how join-rules are validated. The provisioning rule conditions are evaluated until a connection is established and thereafter the connection is locked. However, for Rename rules, the conditions are only validated if there is a connected object for the Management Agent specified.
+For provisioning rules, the conditions are only validated when no connected object exists in the connector space. This is similar to how join-rules are validated. The provisioning [rule](rule) conditions are evaluated until a connection is established and thereafter the connection is locked. However, for Rename rules, the conditions are only validated if there is a connected object for the Management Agent specified.
 
 ```xml
 <Conditions Operator="And">
