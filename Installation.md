@@ -15,7 +15,7 @@ New-EventLog -Source "FIM Metaverse Rules Extension" -LogName Application
 Then, to start using the this kit, all you have to do is copy the FIM.MRE.dll to the extensions folder on the FIM Synchronization Server. The Extensions folder is typically C:\Program Files\Microsoft Forefront Identity Manager\2010\Synchronization Service.
 
 * Copy FIM.MRE.dll to this directory
-* Edit the *.FIM.MRE.xml files to create [the rules] that fit your installation and places the files in the Extensions folder as well (you can specify an [alternative path|alternative rule path] for the rule files)
+* Edit the *.FIM.MRE.xml files to create [the rules] that fit your installation and places the files in the Extensions folder as well (you can specify an alternative path for the rule files - see below)
 * Enable provisioning under Tools -> Options in the menu of the FIM Synchronization Service Manager.
 * Select "Enable metaverse rules extension" and click 'Browse' and select 'FIM.MRE.dll' as the rules extension
 * Select "Enable Provisioning Rules Extension" to put FIM.MRE.dll into action
@@ -28,3 +28,10 @@ To restart the service, use this PowerShell command line on the FIM Synchronizat
 ```Powershell
 Get-Service FIMSync* | Restart-Service
 ```
+
+## Alternative path to rule files
+If you prefer to, you can store the rule files (*.FIM.MRE.xml) in an alternative path as oppose to using the default Extensions folder of your Synchronization Service installation. MRE will look by default in the Extensions folder for rule files unless you specify otherwise.
+
+To set an alternative folder for MRE to read rule files, add the following registry value under HKLM\SOFTWARE\Granfeldt\FIM\MRE -
+
+RuleFilesAlternativePath (REG_SZ): <path>, i.e. C:\Data\RuleFiles
