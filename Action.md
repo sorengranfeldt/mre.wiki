@@ -1,4 +1,4 @@
-This is the action that MRE should perform against the objects in the connector space if the conditions for the rule are met.
+This is the action that MRE should perform against the objects in the connector space if the conditions for the [rule](rule) are met.
 
 Allowed values are -
 * Provision - try to create a new connector space object
