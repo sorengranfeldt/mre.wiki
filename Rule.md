@@ -15,7 +15,3 @@ A rule consists of the following and is contained between the tags <Rule> and </
 * [ConditionalRename](ConditionalRename) - Allows you to specify rename action and conditions (more below)
 * [Conditions](conditions) - Allows you to specify conditions for for rule action to take place
 * [InitialFlows](InitialFlows) - Allows you to specify flow-once values for provisioning actions.
-
-Read more about
-* [What are rules](Rules)
-* 
