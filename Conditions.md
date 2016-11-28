@@ -15,28 +15,35 @@ The overall Conditions element has an attribute called 'Operator' that can have 
 All Conditions are derived from a single base condition tag called ConditionBase and all contain a condition type specified by the xsi:type attribute. All conditions have an optional tag called Description that allows for a more elaborate description of what the condition means.
 
 ## Available condition types are -
-### General*
-[SubCondition](SubCondition)
+### General
+* [SubCondition](SubCondition)
+
 ### RegEx
-** [ConditionMatch]
-** [ConditionNotMatch]
+* [ConditionMatch](ConditionMatch)
+* [ConditionNotMatch](ConditionNotMatch)
+
 ### Connection
-** [ConditionConnectedTo]
-** [ConditionNotConnectedTo]
+* [ConditionConnectedTo](ConditionConnectedTo)
+* [ConditionNotConnectedTo](ConditionNotConnectedTo)
+
 ### Boolean
-** [ConditionIsTrue]
-** [ConditionIsFalse]
-** [ConditionIsNotTrue]
+* [ConditionIsTrue](ConditionIsTrue)
+* [ConditionIsFalse](ConditionIsFalse)
+* [ConditionIsNotTrue](ConditionIsNotTrue)
+
 ### Presence
-** [ConditionIsPresent]
-** [ConditionIsNotPresent]
+* [ConditionIsPresent](ConditionIsPresent)
+* [ConditionIsNotPresent](ConditionIsNotPresent)
+
 ### Date/time
-** [ConditionAfter]
-** [ConditionBefore]
-** [ConditionBetween]
+* [ConditionAfter](ConditionAfter)
+* [ConditionBefore](ConditionBefore)
+* [ConditionBetween](ConditionBetween)
+
 ### Comparision
-** [ConditionAreEqual]
-** [ConditionAreNotEqual]
+* [ConditionAreEqual](ConditionAreEqual)
+* [ConditionAreNotEqual](ConditionAreNotEqual)
+
 ### Deprecated conditions _(don't use)_
-** [ConditionAttributeIsPresent]
-** [ConditionAttributeIsNotPresent]
+* [ConditionAttributeIsPresent](ConditionAttributeIsPresent)
+* [ConditionAttributeIsNotPresent](ConditionAttributeIsNotPresent)
