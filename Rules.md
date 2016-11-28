@@ -19,4 +19,4 @@ The structure of a FIM.MRE.xml rule file should look like this -
 If you change the rules, the FIM Synchronization Service should be restarted for the new rule files to be picked up.
 
 Read more about
-* [Rule definition](rule definition)
+* [Rule definition](rule)
