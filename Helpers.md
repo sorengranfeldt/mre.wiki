@@ -1,4 +1,4 @@
-The Helpers element allows you to define helper values that can be used in your initial flows. For example, you may want to generate a single GUID that is used in multiple attribute flows.
+The Helpers element allows you to define helper values that can be used in your initial flows for the [rule](rule). For example, you may want to generate a single GUID that is used in multiple attribute flows.
 
 The top level Helpers element contains one or more helper types from the list below
 
@@ -11,7 +11,7 @@ The top level Helpers element contains one or more helper types from the list be
 </Helpers>
 ```
 
-Each defined helper can be used multiple times in your initial flows by specifying it using the #helper:helpername# notation with 'helpername' referring to the name of the helper specified using the Name attribute on the helper. Helper names must be unique within the scope of the rule.
+Each defined helper can be used multiple times in your initial flows by specifying it using the #helper:helpername# notation with 'helpername' referring to the name of the helper specified using the Name attribute on the helper. Helper names must be unique within the scope of the [rule](rule).
 
 ```xml
 <AttributeFlowBase xsi:type="AttributeFlowConstant">
