@@ -1,3 +1,4 @@
+## Condition xsi:type=SubCondition
 This allow you to create a sub-condition group that contains other conditions. It can be used to group conditions with a logical *Or* (one or more conditions in the group must be met) or an *And* (all conditions in the group must be met). 
 
 Sub-condition groups can not only contain conditions, but can contain other sub-condition groups, to create nested conditions.
