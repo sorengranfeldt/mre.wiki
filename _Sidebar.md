@@ -4,6 +4,7 @@
 * [Rule definition](rule)
  * [Name element](name)
  * [Action element](action)
+ * [Initial flows](InitialFlows)
  * [Conditions](Conditions)
 
 ## Installation
