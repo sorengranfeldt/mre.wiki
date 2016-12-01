@@ -3,7 +3,6 @@
 * [What are rules?](rules)
 * [Rule definition](rule)
  * [Helpers](helpers)
- * [Action element](action)
  * [Initial flows](InitialFlows)
  * [Conditions](Conditions)
 
