@@ -1,6 +1,7 @@
 MRE operates from rules and you can have as many [rules](rule) as you like in this framework for as many object types as you like.
 
-All rules should be written in valid XML and are contained in a FIM.MRE.xml file. You can have as many rule files as you want and each rule file may contain as many rules as needed for the configuration.
+All rules should be written in valid XML and are contained in a FIM.MRE.xml file. You can have as many rule files as you want and each rule file may contain as many rules as needed for the configuration. A rule can be enabled or disabled individually.
+
 
 The structure of a FIM.MRE.xml rule file should look like this -
 
