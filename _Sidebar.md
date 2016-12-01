@@ -7,4 +7,5 @@
 
 ## Installation
 * [Installing MRE](installation)
+* [Sample rules](sample rules)
 * [Logging](logging)
