@@ -5,7 +5,7 @@ It is up to you to make sure that the date used in the metaverse attribute can b
 
 ```xml
 <ConditionBase xsi:type="ConditionBefore"> 
-  <Description>only when employee has started date is after today</Description> 
+  <Description>only when employee start date is before today</Description> 
   <MVAttribute>employeeStartDate</MVAttribute> 
 </ConditionBase>
 ```
