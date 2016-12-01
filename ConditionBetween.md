@@ -5,7 +5,7 @@ It is up to you to make sure that the dates used in the two metaverse attributes
 
 ```xml
 <ConditionBase xsi:type="ConditionBetween">
-  <Description>now must be between startdate and enddate</Description>
+  <Description>Current date/time (now) must be between startdate and enddate</Description>
   <MVAttributeStartDate>employeeStartDate</MVAttributeStartDate>
   <MVAttributeEndDate>employeeEndDate</MVAttributeEndDate>
 </ConditionBase>
