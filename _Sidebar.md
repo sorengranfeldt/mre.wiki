@@ -3,8 +3,9 @@
 * [What are rules?](rules)
 * [Rule definition](rule)
  * [Helpers](helpers)
- * [Initial flows](InitialFlows)
  * [Conditions](Conditions)
+ * [ConditionalRename](ConditionalRename)
+ * [Initial flows](InitialFlows)
 
 ## Installation
 * [Installing MRE](installation)
