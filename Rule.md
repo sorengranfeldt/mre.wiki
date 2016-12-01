@@ -11,6 +11,7 @@ A rule consists of the following and is contained between the tags <Rule> and </
 * [TargetObject](TargetObject) - This is the class of the connector space object that this rule pertains to, e.g. user, group, computer. If this is a provisioning rule, this is also the class that would be provisioned to the connector space if conditions are met. 
 * [TargetObjectAdditionalClasses](TargetObjectAdditionalClasses) - An optional element that allows you to define additional object classes to add to the new connector space object if supported by the target directory (LDAP servers for example). This can be a static, comma separated list of additional class names, a metaverse attribute containing the classes to add (in the format of #mv:additionalObjectClassesAttributeName#).
 * [Action](Action) - This is the action that MRE should perform against the objects in the connector space if the conditions are met. See details for supported actions
+* [RenameDnFlow](RenameDnFlow) - _Deprecated_
 * [Helpers](Helpers) - Allows you to add rule instance helpers
 * [ConditionalRename](ConditionalRename) - Allows you to specify rename action and conditions (more below)
 * [Conditions](conditions) - Allows you to specify conditions for for rule action to take place
