@@ -1,5 +1,5 @@
 ## Condition xsi:type=ConditionAttributeIsNotPresent
-> NOTICE: This condition is deprecated - use [ConditionIsNotPresent] instead.
+> NOTICE: This condition is deprecated - use [ConditionIsNotPresent](ConditionIsNotPresent) instead.
 
 This condition can be used to check whether a metaverse attribute is missing (i.e. has been recalled or never populated). The name of the metaverse attribute to check is specified in the MVAttribute tag (see below).
 
