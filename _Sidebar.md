@@ -4,6 +4,7 @@
 * [Rule definition](rule)
  * [Name element](name)
  * [Action element](action)
+ * [Conditions](Conditions)
 
 ## Installation
 * [Installing MRE](installation)
