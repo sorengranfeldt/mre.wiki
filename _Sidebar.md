@@ -2,7 +2,7 @@
 ## Rules
 * [What are rules?](rules)
 * [Rule definition](rule)
- * [Name element](name)
+ * [Helpers](helpers)
  * [Action element](action)
  * [Initial flows](InitialFlows)
  * [Conditions](Conditions)
