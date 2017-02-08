@@ -15,19 +15,19 @@ This rule provision a new user to Active Directory (the 'ad' Management Agent) i
       <TargetObject>user</TargetObject>
       <Action>provision</Action>
       <Conditions>
-        <ConditionBase xsi:type="ConditionAttributeIsPresent">
+        <ConditionBase xsi:type="ConditionIsPresent">
           <Description></Description>
           <MVAttribute>domainNamingContext</MVAttribute>
         </ConditionBase>
-        <ConditionBase xsi:type="ConditionAttributeIsPresent">
+        <ConditionBase xsi:type="ConditionIsPresent">
           <Description></Description>
           <MVAttribute>adOrganizationalUnit</MVAttribute>
         </ConditionBase>
-        <ConditionBase xsi:type="ConditionAttributeIsPresent">
+        <ConditionBase xsi:type="ConditionIsPresent">
           <Description></Description>
           <MVAttribute>displayName</MVAttribute>
         </ConditionBase>
-        <ConditionBase xsi:type="ConditionAttributeIsPresent">
+        <ConditionBase xsi:type="ConditionIsPresent">
           <Description></Description>
           <MVAttribute>accountName</MVAttribute>
         </ConditionBase>
@@ -74,7 +74,7 @@ This rule provision a new contact to Active Directory (the ADContacts Management
   <RenameDnFlow>
   </RenameDnFlow>
   <Conditions>
-    <ConditionBase xsi:type="ConditionAttributeIsPresent">
+    <ConditionBase xsi:type="ConditionIsPresent">
       <Description>Only if contact has uid</Description>
       <MVAttribute>uid</MVAttribute>
     </ConditionBase>
