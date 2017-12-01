@@ -12,6 +12,5 @@ By creating an XML document using a text or XML editor, FIM administrators are a
 * [ConditionalRename](ConditionalRename)
 * [Conditions](Conditions)
 * [InitialFlows](InitialFlows)
-* [Sample rules](Sample rules)
 * [Logging](Logging)
 * [Samples](Samples)
