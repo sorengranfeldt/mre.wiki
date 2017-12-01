@@ -1,4 +1,4 @@
-> NOTICE: This element/function is deprecated (use [ConditionalRename](ConditionalRename) instead)
+> WARNING: This element/function is DEPRECATED (use [ConditionalRename](ConditionalRename) instead)
 
 The RenameDnFlow element allows for specifying information for performing renames in a connector space. Renames are typically used against LDAP source, such as Active Directory for moving objects between OUs.
 
