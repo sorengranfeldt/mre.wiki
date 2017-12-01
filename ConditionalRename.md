@@ -6,7 +6,7 @@ Source element - This is the source attribute containing the new anchor value, e
 * _DNAttribute_ - Current only the value [DN] is supported. 
 * _Conditions_ - This contains a list of the [conditions](conditions) that must to be met before the renaming is done. These [conditions](conditions) are specified exactly as the conditions used for provisioning and deprovisioning.
 
-_*NOTE*_ - You can include the ConditionRename element in a 'Provision' action and that rule could then also rename an existing connector if conditions match.
+> _*NOTE*_ - You can include the ConditionRename element in a 'Provision' action and that rule could then also rename an existing connector if conditions match.
 
 _Please note the Action in the sample below is set to 'Rename' for rename rules._
 
