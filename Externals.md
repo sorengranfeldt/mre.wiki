@@ -39,4 +39,6 @@ With externals defined, you can now specify a rule that will utilize the externa
   <TargetObject>person</TargetObject>
 </Rule>
 ```
-Notice that the Type is 'External' and that the ExternalReferenceId refers back to external LegacyProvisionCode in the Externals section above. With this setup, the DLL 'mvextensionlegacy.dll' is loaded and the Provision entry point in this DLL is called for this rule. Please note, that you can have [Conditions](Conditions) for an external rule as well if you only want MRE to call the external under some circumstance. [InitialFlows](InitialFlows) does not apply to external type rules, though. They must handled in the external DLL.
+> Notice that the Type is 'External' and that the ExternalReferenceId refers back to external LegacyProvisionCode in the Externals section above.
+
+With this setup, the DLL 'mvextensionlegacy.dll' is loaded and the Provision entry point in this DLL is called for this rule. Please note, that you can have [Conditions](Conditions) for an external rule as well if you only want MRE to call the external under some circumstance. [InitialFlows](InitialFlows) does not apply to external type rules, though. They must handled in the external DLL.
