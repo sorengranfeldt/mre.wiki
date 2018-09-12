@@ -4,7 +4,7 @@ A rule consists of the following and is contained between the tags <Rule> and </
 * [Name](name) - Contains a descriptive name for the rule. Required. 
 * [Description](Description) - Contains a more elaborate description of what the rule does. Not required.
 * [Type](Externals) - A value specifying whether this is a MRE rule ('Default') or an 'External' rule. If no value is specified, the default is MRE rule ('Default'). See [Externals](Externals) for more information on externals.
-* [ExternalReferenceId](ExternalReferenceId]) - A unique value for rule lookups used for reprovisioning. Not required (_reserved for future use_).
+* [ExternalReferenceId](Externals]) - A value referencing the [external](Externals) that is called for this rule. Only used if Type is 'External'. Not required (_reserved for future use_).
 * [ReferenceId](ReferenceId]) - A unique value for rule lookups used for reprovisioning. Not required (_reserved for future use_).
 * [TargetManagementAgentName](TargetManagementAgentName) - The name of the Management Agent (MA) that is targeted by the rule.The name must match the name of the MA as seen in the FIM Synchronization Service Manager.  
 * [Enabled](Enabled) - This allow for a rule to be enabled or disabled selectivily without disabling provisioning for all rules as you would normally do in FIM. If set to false, the rule is not processed.
