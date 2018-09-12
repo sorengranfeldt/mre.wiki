@@ -63,7 +63,7 @@ This rule provision a new user to Active Directory (the 'ad' Management Agent) i
 This sample show a complete Rules file that have the section [External](Externals) that describes properties of another DLL that implements provisioning code for FIM/MIM. MRE has the ability to call out to a DLL for handling specific situations that cannot yet be handled by the default MRE framework. By specifying an external and a rule with type 'External' you can extend the functionality of MRE. The rule below calls the Provision entrypoint in the mvextensionslegacy.dll for all persons that have no connector to the AD management agent.
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
-<RulesFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<RulesFile>
 
   <Externals>
     <External>
