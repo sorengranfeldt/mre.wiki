@@ -59,6 +59,35 @@ This rule provision a new user to Active Directory (the 'ad' Management Agent) i
     </Rule>
 ```
 
+### Provision person using external DLL 
+This sample show a complete Rules file that have the section [External](Externals) that describes properties of another DLL that implements provisioning code for FIM/MIM. MRE has the ability to call out to a DLL for handling specific situations that cannot yet be handled by the default MRE framework. By specifying an external and a rule with type 'External' you can extend the functionality of MRE. The rule below calls the Provision entrypoint in the mvextensionslegacy.dll for all persons that have no connector to the AD management agent.
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<RulesFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <Externals>
+    <External>
+      <ReferenceId>LegacyProvision</ReferenceId>
+      <Type>Provision</Type>
+      <Filename>mvextensionlegacy.dll</Filename>
+    </External>
+  </Externals>
+
+  <Rules>
+    <Rule>
+      <Name>Test Code</Name>
+      <Action>Provision</Action>
+      <Type>External</Type>
+      <ExternalReferenceId>LegacyProvisionCode</ExternalReferenceId>
+      <TargetManagementAgentName>ad</TargetManagementAgentName>
+      <Enabled>true</Enabled>
+      <SourceObject>person</SourceObject>
+      <TargetObject>user</TargetObject>
+    </Rule>
+  </Rules>
+</RulesFile>
+```
+
 ### Provision contact to Active Directory
 This rule provision a new contact to Active Directory (the ADContacts Management Agent) if the metaverse object is connected to HR. There is only on initial flow which populates the DN with a fixed OU location but a variable CN by using the value of the metaverse attribute 'uid'.
 
