@@ -7,8 +7,7 @@ A rule consists of the following elements that are required / allowed -
 * [ExternalReferenceId](Externals]) - A value referencing the [external](Externals) that is called for this rule. Only required if Type is 'External'.
 * [ReferenceId](ReferenceId]) - A unique value for rule lookups used for reprovisioning. Not required (_reserved for future use_).
 * [TargetManagementAgentName](TargetManagementAgentName) - The name of the Management Agent (MA) that is targeted by the rule.The name must match the name of the MA as seen in the FIM Synchronization Service Manager.  
-* [Enabled](Enabled) - This allow for a rule to be enabled or disabled selectivily without disabling provisioning for all rules as you would normally do in FIM. If set to false, the rule is not processed.
-** Allowed value(s) are 'true' or 'false' (case-sensitive)  
+* [Enabled](Enabled) - This allow for a rule to be enabled or disabled selectivily without disabling provisioning for all rules as you would normally do in FIM. If set to false, the rule is not processed. Allowed value(s) are 'true' or 'false' (case-sensitive)  
 * [SourceObject](SourceObject) - This is the class of the metaverse object that this rule pertains to, e.g. person or group 
 * [TargetObject](TargetObject) - This is the class of the connector space object that this rule pertains to, e.g. user, group, computer. If this is a provisioning rule, this is also the class that would be provisioned to the connector space if conditions are met. 
 * [TargetObjectAdditionalClasses](TargetObjectAdditionalClasses) - An optional element that allows you to define additional object classes to add to the new connector space object if supported by the target directory (LDAP servers for example). This can be a static, comma separated list of additional class names, a metaverse attribute containing the classes to add (in the format of #mv:additionalObjectClassesAttributeName#).
