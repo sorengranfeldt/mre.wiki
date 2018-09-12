@@ -7,6 +7,7 @@ By creating an XML document using a text or XML editor, FIM administrators are a
 ***
 
 ### Read more about -
+* [Externals](Externals)
 * [Rules](Rules)
 * [Helpers](Helpers)
 * [ConditionalRename](ConditionalRename)
