@@ -9,14 +9,14 @@ To define one or more reference to DLL's that MRE can call, you add a section '<
 ```xml
 <Externals>
   <External>
-    <ReferenceId>LegacyProvision</ReferenceId>
+    <ReferenceId>LegacyProvisionCode</ReferenceId>
     <Type>Provision</Type>
-    <Filename>mvextensiontest.dll</Filename>
+    <Filename>mvextensionlegacy.dll</Filename>
   </External>
   <External>
-    <ReferenceId>LegacyDelete</ReferenceId>
+    <ReferenceId>LegacyDeleteCode</ReferenceId>
     <Type>ShouldDeleteFromMV</Type>
-    <Filename>mvextensiontest.dll</Filename>
+    <Filename>mvextensionlegacy.dll</Filename>
   </External>
 </Externals>
 ```
