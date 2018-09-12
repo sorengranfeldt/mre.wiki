@@ -1,4 +1,6 @@
-MRE offers a lot of flexibility in defining rules. However, sometimes you may need a little extra flexibility or even have a need to reuse old code together with MRE. As of version 1.2.5.0, this is possible.
+_Supported as of version 1.2.5.0_
+
+MRE offers a lot of flexibility in defining rules. However, sometimes you may need a little extra flexibility or even have a need to reuse old code together with MRE.
 
 You can define rules that make calls to one or more other extensions based on the IMVSynchronization interface. By definining Externals in your rule files, you can reference other DLL's and have them be called be a MRE rule.
 
