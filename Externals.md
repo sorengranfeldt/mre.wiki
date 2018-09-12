@@ -31,6 +31,7 @@ With externals defined, you can now specify a rule that will utilize the externa
 ```xml
 <Rule>
   <Name>Legacy Provisioning</Name>
+  <Action>Provision</Action>
   <Type>External</Type>
   <ExternalReferenceId>LegacyProvisionCode</ExternalReferenceId>
   <TargetManagementAgentName>AD</TargetManagementAgentName>
