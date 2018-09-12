@@ -20,6 +20,6 @@ To define one or more reference to DLL's that MRE can call, you add a section '<
 ```
 Each External element must have the following elements 
 
-* _ReferenceId_ - a uniqie ID that will used as a reference from a [Rule](Rule) to refer back to the external information. The ReferenceId must be unique across all externals.
+* _ReferenceId_ - a unique ID that will used as a reference from a [Rule](Rule) to refer back to the external information. The ReferenceId must be unique across all externals.
 * _Type_ - a type describing what type of entrypoint in the external DLL that is to be called. The value can be either 'Provision' or 'ShouldDeleteFromMV' (ShouldDeleteFromMV is not supported currently, but reserved for future use).
 * _Filename_ - The path to the external DLL that will be loaded and used for a references to that external. You can specify a full path or just the filename. If no full path is specified, then the FIM/MIM extensions folder will be assumed as location.
