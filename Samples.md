@@ -67,7 +67,7 @@ This sample show a complete Rules file that have the section [External](External
 
   <Externals>
     <External>
-      <ReferenceId>LegacyProvision</ReferenceId>
+      <ReferenceId>LegacyProvisionCode</ReferenceId>
       <Type>Provision</Type>
       <Filename>mvextensionlegacy.dll</Filename>
     </External>
