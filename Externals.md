@@ -1,4 +1,4 @@
-_Supported as of version 1.2.5.0_
+_Supported as of version 1.2.5.2_
 
 MRE offers a lot of flexibility in defining rules. However, sometimes you may need a little extra flexibility or even have a need to reuse old code together with MRE.
 
