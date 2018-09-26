@@ -29,7 +29,7 @@ Each External element must have the following elements -
 
 * _ReferenceId_ - a unique ID that will used as a reference from a [Rule](Rule) to refer back to the external information. The ReferenceId must be unique across all externals.
 * _Type_ - a type describing what type of entrypoint in the external DLL that is to be called. The value can be either 'Provision' or 'ShouldDeleteFromMV' (ShouldDeleteFromMV is not supported currently, but reserved for future use).
-* _Filename_ - The path to the external DLL that will be loaded and called. You can specify a full path or just the filename. If no full path is specified, then the FIM/MIM extensions folder will be assumed as location.
+* _Filename_ - The path to the external DLL that will be loaded and called. You can specify a full path or just the filename. If no full path is specified, then the FIM/MIM extensions folder will be assumed as location. However, please note that if you use an [alternative path for rules files](Installation), it is assumed that any external files are also located there, unless a full path to the external is specified.
 
 With externals defined, you can now specify a rule that will utilize the external DLL code. The rule should be structured as a normal rule but should have a type of 'External' and a ExternalReferenceId that refers back to the External definition. A sample external rule could look like this -
 
