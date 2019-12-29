@@ -31,6 +31,9 @@ All Conditions are derived from a single base condition tag called ConditionBase
 * [ConditionIsFalse](ConditionIsFalse)
 * [ConditionIsNotTrue](ConditionIsNotTrue)
 
+### Bit
+* [ConditionBitIsSet](ConditionBitIsSet)
+* [ConditionBitIsNotSet](ConditionBitIsNotSet)
 ### Presence
 * [ConditionIsPresent](ConditionIsPresent)
 * [ConditionIsNotPresent](ConditionIsNotPresent)
