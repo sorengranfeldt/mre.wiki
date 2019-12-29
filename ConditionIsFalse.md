@@ -1,5 +1,5 @@
 ## ConditionIsFalse
-> TO BE DOCUMENTED
+This condition returns true if the value of the metaverse attribute is present and false. If no value is present in the specific metaverse attribute, false is returned and the condition is not met.
 
 ```xml
 <ConditionBase xsi:type="ConditionIsFalse">
