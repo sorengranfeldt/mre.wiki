@@ -1,5 +1,7 @@
 ## ConditionBitIsSet
-> TO BE DOCUMENTED
+This condition can be used to check whether a specific bit is set on an integer-type metaverse attribute. The name of the metaverse attribute to check is specified in the MVAttributeName tag (see below) and the bit to check is specified in the BitPosition tag (zero-based).
+
+If the metaverse attribute is not present, the condition is not met and false is returned.
 
 ```xml
 <ConditionBase xsi:type="ConditionBitIsSet">
