@@ -52,6 +52,7 @@ This rule provision a new user to Active Directory (the 'ad' Management Agent) i
           <Target>userAccountControl</Target>
         </AttributeFlowBase>
         <AttributeFlowBase xsi:type="AttributeFlowAttribute">
+          <UppercaseTargetValue>true</UppercaseTargetValue>
           <Source>accountName</Source>
           <Target>sAMAccountName</Target>
         </AttributeFlowBase>
