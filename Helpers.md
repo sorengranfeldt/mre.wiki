@@ -37,3 +37,12 @@ This helper allow you to define a constant once, that can be reused throughout y
   <Value>Passw0rd!</Value>
 </Constant>
 ```
+
+### Random Password Generator
+This helper function generates a random password of specified length each time it's called. System.Security.Cryptography is used rather than System.Random for stronger randomness guarantees. Passwords are created from a fixed set of characters which limits the potential randomness but maintains compatibility with some legacy systems.
+
+```xml
+<Helpers>
+  <RandomPassword Name="RndPassword" Length="48"></RandomPassword>
+</Helpers>
+```
