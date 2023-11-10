@@ -46,6 +46,8 @@ All Conditions are derived from a single base condition tag called ConditionBase
 ### Comparision
 * [ConditionAreEqual](ConditionAreEqual)
 * [ConditionAreNotEqual](ConditionAreNotEqual)
+* [ConditionContains](ConditionContains)
+* [ConditionNotContains](ConditionNotContains)
 
 ### Deprecated conditions _(don't use)_
 * [ConditionAttributeIsPresent](ConditionAttributeIsPresent)
